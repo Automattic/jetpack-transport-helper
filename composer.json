@@ -1,50 +1,50 @@
 {
 	"name": "automattic/jetpack-transport-helper",
 	"description": "Package to help transport server communication",
-	"type": "jetpack-library",
 	"license": "GPL-2.0-or-later",
+	"type": "jetpack-library",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-backup-helper-script-manager": "^0.4.3",
-		"automattic/jetpack-connection": "^9.24.0"
+		"automattic/jetpack-backup-helper-script-manager": "^0.4.4-alpha",
+		"automattic/jetpack-connection": "^9.24.1-alpha"
 	},
 	"require-dev": {
-		"yoast/phpunit-polyfills": "^4.0.0",
-		"automattic/phpunit-select-config": "^1.0.12"
+		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"yoast/phpunit-polyfills": "^4.0.0"
 	},
 	"suggest": {
 		"automattic/jetpack-autoloader": "Allow for better interoperability with other plugins that use this package."
 	},
-	"autoload": {
-		"files": [
-			"actions.php"
-		],
-		"classmap": [
-			"src/"
-		]
-	},
-	"scripts": {
-		"phpunit": [
-			"phpunit-select-config phpunit.#.xml.dist --colors=always"
-		],
-		"test-php": "@composer phpunit",
-		"test-php-coverage": "php -dpcov.directory=. ./vendor/bin/phpunit-select-config phpunit.#.xml.dist --coverage-php \"$COVERAGE_DIR/php.cov\"",
-		"build-production": "echo 'Add your build step to composer.json, please!'",
-		"build-development": "echo 'Add your build step to composer.json, please!'"
-	},
 	"minimum-stability": "dev",
 	"prefer-stable": true,
+	"autoload": {
+		"classmap": [
+			"src/"
+		],
+		"files": [
+			"actions.php"
+		]
+	},
 	"extra": {
-		"mirror-repo": "Automattic/jetpack-transport-helper",
-		"version-constants": {
-			"::PACKAGE_VERSION": "src/class-package-version.php"
+		"branch-alias": {
+			"dev-trunk": "0.4.x-dev"
 		},
 		"changelogger": {
 			"link-template": "https://github.com/Automattic/jetpack-transport-helper/compare/v${old}...v${new}"
 		},
-		"branch-alias": {
-			"dev-trunk": "0.4.x-dev"
-		},
-		"textdomain": "jetpack-transport-helper"
+		"mirror-repo": "Automattic/jetpack-transport-helper",
+		"textdomain": "jetpack-transport-helper",
+		"version-constants": {
+			"::PACKAGE_VERSION": "src/class-package-version.php"
+		}
+	},
+	"scripts": {
+		"build-development": "echo 'Add your build step to composer.json, please!'",
+		"build-production": "echo 'Add your build step to composer.json, please!'",
+		"phpunit": [
+			"phpunit-select-config phpunit.#.xml.dist --colors=always"
+		],
+		"test-php": "@composer phpunit",
+		"test-php-coverage": "php -dpcov.directory=. ./vendor/bin/phpunit-select-config phpunit.#.xml.dist --coverage-php \"$COVERAGE_DIR/php.cov\""
 	}
 }
