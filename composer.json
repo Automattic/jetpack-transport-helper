@@ -5,11 +5,11 @@
 	"type": "jetpack-library",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-backup-helper-script-manager": "^0.4.4-alpha",
-		"automattic/jetpack-connection": "^9.25.0-alpha"
+		"automattic/jetpack-backup-helper-script-manager": "^0.4.4",
+		"automattic/jetpack-connection": "^9.25.0"
 	},
 	"require-dev": {
-		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"automattic/phpunit-select-config": "^1.0.13",
 		"yoast/phpunit-polyfills": "^4.0.0"
 	},
 	"suggest": {
